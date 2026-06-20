@@ -1,0 +1,105 @@
+:root {
+  --font-display: 'Baloo 2', 'Noto Sans Bengali', sans-serif;
+  --font-body: 'Inter', 'Noto Sans Bengali', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --c-purple: #7F77DD;
+  --c-purple-dark: #534AB7;
+  --c-purple-deep: #3C3489;
+  --c-purple-light: #EEEDFE;
+
+  --c-coral: #D85A30;
+  --c-coral-dark: #993C1D;
+  --c-coral-light: #FAECE7;
+
+  --c-teal: #1D9E75;
+  --c-teal-dark: #0F6E56;
+  --c-teal-light: #E1F5EE;
+
+  --c-pink: #D4537E;
+  --c-pink-dark: #993556;
+  --c-pink-light: #FBEAF0;
+
+  --c-amber: #EF9F27;
+  --c-amber-dark: #854F0B;
+  --c-amber-light: #FAEEDA;
+
+  --c-blue: #378ADD;
+  --c-blue-dark: #185FA5;
+  --c-blue-light: #E6F1FB;
+
+  --bg-base: #FFFCF6;
+  --bg-surface: #FFFFFF;
+  --bg-sunken: #F7F3EA;
+  --bg-hover: #F1ECDF;
+  --text-primary: #221F2E;
+  --text-secondary: #6B6678;
+  --text-tertiary: #9D98A8;
+  --border-soft: rgba(34,31,46,0.08);
+  --border-mid: rgba(34,31,46,0.14);
+  --shadow-card: 0 1px 2px rgba(34,31,46,0.04), 0 8px 24px -8px rgba(34,31,46,0.08);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+}
+
+[data-theme="dark"] {
+  --bg-base: #15131D;
+  --bg-surface: #1E1B29;
+  --bg-sunken: #262236;
+  --bg-hover: #2D2840;
+  --text-primary: #F4F2FA;
+  --text-secondary: #B1ABC2;
+  --text-tertiary: #7A7490;
+  --border-soft: rgba(255,255,255,0.08);
+  --border-mid: rgba(255,255,255,0.14);
+  --shadow-card: 0 1px 2px rgba(0,0,0,0.2), 0 8px 24px -8px rgba(0,0,0,0.4);
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1, h2, h3, .display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+a { color: inherit; text-decoration: none; }
+button { font-family: var(--font-body); }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-mid); border-radius: 8px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-tertiary); }
+
+:focus-visible {
+  outline: 2px solid var(--c-purple);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.scrollbar-none::-webkit-scrollbar { display: none; }
+.scrollbar-none { scrollbar-width: none; }
